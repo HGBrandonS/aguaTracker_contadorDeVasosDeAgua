@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+    <title>AguaTracker</title>
+</head>
+<body>
+    <header>
+            <div class="logo">
+                <img src="img/gota.png" alt="gota agua">
+                <h1>AguaTracker</h1>
+            </div>
+            <button class="boton_encabezado"><img src="img/ajustes.png" alt="">Editar meta</button>
+    </header>
+    <main class="contenido">
+        <section class="tarjeta">
+            <div class="daily-reg">
+                <img src="img/vaso_agua.png" alt="vaso agua" >
+                <p id="contador-hoy">cantidad vasos hoy</p>
+                <div id="progressbar">
+                    <div></div>
+                </div>
+            </div>
+            <div class="botones-daily-reg">
+                <button class="vaso-mas"><ion-icon name="add-outline"></ion-icon>1 vaso</button>
+                <button class="vaso-menos"><ion-icon name="remove-outline"></ion-icon>1</button>
+            </div>
+        </section>
+        <div class="mini-tarjeta">
+            <p>meta:</p>
+            <ul class="selector-meta">
+                <li>diaria</li>
+                <li>semanal</li>
+            </ul>
+        </div>
+        <section class="tarjeta">
+            <div class="semanal-res">
+                <h2>Resumen Semanal</h2>
+                <p>Consumo de agua de la semana</p>
+                <div class="grafica-semana">
+                    <div class="linea-meta">
+                        <span></span>
+                    </div>
+
+                    <div class="barras-semana">
+                        <div class="dia-columna">
+                            <div class="barra-area">
+                                <div class="barra"></div>
+                            </div>
+                            <span class="dia-label" >Lun</span>
+                        </div>
+                        <div class="dia-columna">
+                            <div class="barra-area">
+                                <div class="barra"></div>
+                            </div>
+                            <span class="dia-label" >Mar</span>
+                        </div>
+                        <div class="dia-columna">
+                            <div class="barra-area">
+                                <div class="barra"></div>
+                            </div>
+                            <span class="dia-label" >Mié</span>
+                        </div>
+                        <div class="dia-columna">
+                            <div class="barra-area">
+                                <div class="barra"></div>
+                            </div>
+                            <span class="dia-label" >Jue</span>
+                        </div>
+                        <div class="dia-columna">
+                            <div class="barra-area">
+                                <div class="barra"></div>
+                            </div>
+                            <span class="dia-label" >Vie</span>
+                        </div>
+                        <div class="dia-columna">
+                            <div class="barra-area">
+                                <div class="barra"></div>
+                            </div>
+                            <span class="dia-label" >Sáb</span>
+                        </div>
+                        <div class="dia-columna">
+                            <div class="barra-area">
+                                <div class="barra"></div>
+                            </div>
+                            <span class="dia-label" >Dom</span>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-titulo">Total</span>
+                        <p class="stat-valor" id="stat-total"></p>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-titulo">Promedio</span>
+                        <p class="stat-valor" id="stat-promedio"></p>
+                    </div>
+                    <div class="stat-card stat-max">
+                        <span class="stat-titulo">Más agua</span>
+                        <p class="stat-valor" id="stat-max"></p>
+                    </div>
+                    <div class="stat-card stat-min">
+                        <span class="stat-titulo">Menos agua</span>
+                        <p class="stat-valor" id="stat-min"></p>
+                    </div>
+                </div>
+    </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+
+    <script src="main.js"></script>
+</body>
+</html>
